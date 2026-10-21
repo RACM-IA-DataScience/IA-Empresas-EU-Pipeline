@@ -1,0 +1,13 @@
+{
+    "timestamp": "2026-05-10T10:46:14.544761",
+    "origen": "extracted_ia_empresas",
+    "destino": "transformed_ia_empresas",
+    "operaciones": [
+        "Limpieza de filas nulas",
+        "Casting de columnas 2021 y 2023 a float",
+        "Filtro de outliers con IQR en columna 2023",
+        "Normalización Min-Max en columna 2023",
+        "Creación de columna crecimiento_ia_21_23_pct"
+    ],
+    "autor": "Roberto Alejandro Chagra Martinez"
+}

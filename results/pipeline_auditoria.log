@@ -1,0 +1,11 @@
+[2026-05-10 10:25:37] EXTRACT: Se guardaron 52 registros en extracted_ia_empresas
+[2026-05-10 10:25:47] TRANSFORM: Columna 2023: 24 outliers eliminados.
+[2026-05-10 10:25:47] TRANSFORM: Columna derivada 'crecimiento_ia_21_23_pct' creada exitosamente.
+[2026-05-10 10:29:31] TRANSFORM: Columna 2023: 0 outliers eliminados.
+[2026-05-10 10:29:31] TRANSFORM: Columna derivada 'crecimiento_ia_21_23_pct' creada exitosamente.
+[2026-05-10 10:45:23] EXTRACT: Se guardaron 52 registros en extracted_ia_empresas
+[2026-05-10 10:45:23] TRANSFORM: Columna 2023: 24 outliers eliminados.
+[2026-05-10 10:45:23] TRANSFORM: Columna derivada 'crecimiento_ia_21_23_pct' creada exitosamente.
+[2026-05-10 10:46:13] EXTRACT: Se guardaron 52 registros en extracted_ia_empresas
+[2026-05-10 10:46:14] TRANSFORM: Columna 2023: 24 outliers eliminados.
+[2026-05-10 10:46:14] TRANSFORM: Columna derivada 'crecimiento_ia_21_23_pct' creada exitosamente.
