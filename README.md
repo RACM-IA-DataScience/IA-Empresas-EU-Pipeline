@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Adopción de IA en la UE: Pipeline de Ingeniería de Datos" width="100%" />
+</p>
+
 # Pipeline de Fundamentos de Ingenieria de Datos: Adopción de IA en Empresas (UE)
 
 Este proyecto implementa una arquitectura de datos completa (End-to-End) para el análisis de la adopción de Inteligencia Artificial en empresas de la Unión Europea durante el periodo 2021-2023. El sistema transita desde la ingesta de datos brutos hasta la exposición de insights mediante una API de Serving optimizada.
